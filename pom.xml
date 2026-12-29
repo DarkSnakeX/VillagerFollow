@@ -99,7 +99,7 @@
         <dependency>
             <groupId>com.github.datatags.MobChipLite</groupId>
             <artifactId>mobchip-bukkit</artifactId>
-            <version>1.10.22</version>
+            <version>1.10.24</version>
         </dependency>
         <dependency>
             <groupId>io.papermc.paper</groupId>
